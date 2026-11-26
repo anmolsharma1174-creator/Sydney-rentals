@@ -1,0 +1,15 @@
+dwelling_type,bedrooms,lodgements,median_rent
+Flat/Unit,0,2706,530.0
+Flat/Unit,1,47113,680.0
+Flat/Unit,2,70545,780.0
+Flat/Unit,3,12058,1100.0
+Flat/Unit,4,704,1400.0
+House,0,162,500.0
+House,1,3782,500.0
+House,2,11423,620.0
+House,3,22782,720.0
+House,4,19258,850.0
+Terrace/Townhouse,1,359,500.0
+Terrace/Townhouse,2,2622,700.0
+Terrace/Townhouse,3,4570,840.0
+Terrace/Townhouse,4,1531,960.0

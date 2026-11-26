@@ -1,0 +1,247 @@
+postcode,suburbs_short,suburbs_all,latitude,longitude,label
+2000,Sydney +7,"Barangaroo, Darling Harbour, Dawes Point, Haymarket, Millers Point, Sydney, Sydney South, The Rocks",-33.86,151.2566,2000 Sydney +7
+2007,"Broadway, Ultimo","Broadway, Ultimo",-33.8832,151.1966,"2007 Broadway, Ultimo"
+2008,"Chippendale, Darlington +1","Chippendale, Darlington, Golden Grove",-33.8911,151.1939,"2008 Chippendale, Darlington +1"
+2009,"Darling Island, Pyrmont","Darling Island, Pyrmont",-33.8712,151.1931,"2009 Darling Island, Pyrmont"
+2010,"Darlinghurst, Surry Hills","Darlinghurst, Surry Hills",-33.8841,151.2123,"2010 Darlinghurst, Surry Hills"
+2011,"Elizabeth Bay, Hmas Kuttabul +4","Elizabeth Bay, Hmas Kuttabul, Kings Cross, Potts Point, Rushcutters Bay, Woolloomooloo",-33.8736,151.2216,"2011 Elizabeth Bay, Hmas Kuttabul +4"
+2015,"Alexandria, Beaconsfield +1","Alexandria, Beaconsfield, Eveleigh",-33.9101,151.1948,"2015 Alexandria, Beaconsfield +1"
+2016,Redfern,Redfern,-33.8949,151.2062,2016 Redfern
+2017,Waterloo +1,"Waterloo, Zetland",-33.9039,151.2063,2017 Waterloo +1
+2018,"Eastlakes, Rosebery","Eastlakes, Rosebery",-33.9233,151.2027,"2018 Eastlakes, Rosebery"
+2019,"Banksmeadow, Botany","Banksmeadow, Botany",-33.9469,151.2073,"2019 Banksmeadow, Botany"
+2020,"Mascot, Sydney Domestic Airport +1","Mascot, Sydney Domestic Airport, Sydney International Airport",-33.9362,151.1768,"2020 Mascot, Sydney Domestic Airport +1"
+2021,"Centennial Park, Moore Park +1","Centennial Park, Moore Park, Paddington",-33.8957,151.2272,"2021 Centennial Park, Moore Park +1"
+2022,Bondi Junction +1,"Bondi Junction, Queens Park",-33.8964,151.245,2022 Bondi Junction +1
+2023,Bellevue Hill,Bellevue Hill,-33.8847,151.2559,2023 Bellevue Hill
+2024,"Bronte, Charing Cross +1","Bronte, Charing Cross, Waverley",-33.9044,151.2594,"2024 Bronte, Charing Cross +1"
+2025,Woollahra,Woollahra,-33.8887,151.2405,2025 Woollahra
+2026,Bondi +4,"Ben Buckler, Bondi, Bondi Beach, North Bondi, Tamarama",-33.891,151.269,2026 Bondi +4
+2027,"Darling Point, Edgecliff +2","Darling Point, Edgecliff, Hmas Rushcutters, Point Piper",-33.869,151.2505,"2027 Darling Point, Edgecliff +2"
+2028,Double Bay,Double Bay,-33.8784,151.241,2028 Double Bay
+2029,Rose Bay,Rose Bay,-33.8757,151.267,2029 Rose Bay
+2030,"Diamond Bay, Dover Heights +4","Diamond Bay, Dover Heights, Hmas Watson, Rose Bay North, Vaucluse, Watsons Bay",-33.8584,151.276,"2030 Diamond Bay, Dover Heights +4"
+2031,Clovelly +3,"Clovelly, Clovelly West, Randwick, St Pauls",-33.9148,151.2392,2031 Clovelly +3
+2032,"Daceyville, Kingsford","Daceyville, Kingsford",-33.9303,151.2239,"2032 Daceyville, Kingsford"
+2033,Kensington,Kensington,-33.9114,151.2184,2033 Kensington
+2034,"Coogee, South Coogee","Coogee, South Coogee",-33.9291,151.2522,"2034 Coogee, South Coogee"
+2035,Maroubra +2,"Maroubra, Maroubra South, Pagewood",-33.9456,151.2413,2035 Maroubra +2
+2036,"Chifley, Eastgardens +7","Chifley, Eastgardens, Hillsdale, La Perouse, Little Bay, Malabar, Matraville, Phillip Bay, Port Botany",-33.9696,151.2378,"2036 Chifley, Eastgardens +7"
+2037,"Forest Lodge, Glebe","Forest Lodge, Glebe",-33.8802,151.1845,"2037 Forest Lodge, Glebe"
+2038,Annandale,Annandale,-33.8816,151.1702,2038 Annandale
+2039,Rozelle,Rozelle,-33.8672,151.1719,2039 Rozelle
+2040,"Leichhardt, Lilyfield","Leichhardt, Lilyfield",-33.8788,151.1568,"2040 Leichhardt, Lilyfield"
+2041,Balmain +2,"Balmain, Balmain East, Birchgrove",-33.8586,151.1801,2041 Balmain +2
+2042,"Enmore, Newtown","Enmore, Newtown",-33.9006,151.1754,"2042 Enmore, Newtown"
+2043,Erskineville,Erskineville,-33.9035,151.1847,2043 Erskineville
+2044,St Peters +2,"St Peters, Sydenham, Tempe",-33.9207,151.1707,2044 St Peters +2
+2045,Haberfield,Haberfield,-33.8793,151.1387,2045 Haberfield
+2046,"Abbotsford, Canada Bay +5","Abbotsford, Canada Bay, Chiswick, Five Dock, Rodd Point, Russell Lea, Wareemba",-33.866,151.1339,"2046 Abbotsford, Canada Bay +5"
+2047,Drummoyne,Drummoyne,-33.8539,151.1657,2047 Drummoyne
+2048,"Stanmore, Westgate","Stanmore, Westgate",-33.8942,151.1656,"2048 Stanmore, Westgate"
+2049,Petersham +2,"Lewisham, Petersham, Petersham North",-33.8972,151.1508,2049 Petersham +2
+2050,"Camperdown, Missenden Road","Camperdown, Missenden Road",-33.8904,151.176,"2050 Camperdown, Missenden Road"
+2060,North Sydney +6,"Hmas Platypus, Hmas Waterhen, Lavender Bay, Mcmahons Point, North Sydney, North Sydney Shoppingworld, Waverton",-33.8399,151.2046,2060 North Sydney +6
+2061,"Kirribilli, Milsons Point","Kirribilli, Milsons Point",-33.8488,151.2124,"2061 Kirribilli, Milsons Point"
+2062,Cammeray,Cammeray,-33.8228,151.2125,2062 Cammeray
+2063,Northbridge,Northbridge,-33.8126,151.2148,2063 Northbridge
+2064,Artarmon,Artarmon,-33.8132,151.1838,2064 Artarmon
+2065,Crows Nest +6,"Crows Nest, Gore Hill, Greenwich, Naremburn, Royal North Shore Hospital, St Leonards, Wollstonecraft",-33.8284,151.1922,2065 Crows Nest +6
+2066,Lane Cove +7,"Lane Cove, Lane Cove North, Lane Cove West, Linley Point, Longueville, Northwood, Osborne Park, Riverview",-33.8186,151.1609,2066 Lane Cove +7
+2067,Chatswood +1,"Chatswood, Chatswood West",-33.7984,151.1771,2067 Chatswood +1
+2068,Willoughby +5,"Castlecrag, Middle Cove, North Willoughby, Willoughby, Willoughby East, Willoughby North",-33.8009,151.2027,2068 Willoughby +5
+2069,Roseville +2,"Castle Cove, Roseville, Roseville Chase",-33.7802,151.1954,2069 Roseville +2
+2070,Lindfield +2,"East Lindfield, Lindfield, Lindfield West",-33.7804,151.162,2070 Lindfield +2
+2071,"East Killara, Killara","East Killara, Killara",-33.7586,151.1766,"2071 East Killara, Killara"
+2072,Gordon,Gordon,-33.7546,151.1532,2072 Gordon
+2073,"Pymble, West Pymble","Pymble, West Pymble",-33.7573,151.1303,"2073 Pymble, West Pymble"
+2074,"Bobbin Head, North Turramurra +3","Bobbin Head, North Turramurra, South Turramurra, Turramurra, Warrawee",-33.7352,151.1237,"2074 Bobbin Head, North Turramurra +3"
+2075,St Ives +2,"North St Ives, St Ives, St Ives Chase",-33.7237,151.1673,2075 St Ives +2
+2076,"Normanhurst, North Wahroonga +1","Normanhurst, North Wahroonga, Wahroonga",-33.7233,151.1082,"2076 Normanhurst, North Wahroonga +1"
+2077,Hornsby +3,"Asquith, Hornsby, Hornsby Heights, Waitara",-33.6919,151.0975,2077 Hornsby +3
+2079,Mount Colah,Mount Colah,-33.6666,151.1127,2079 Mount Colah
+2080,Mount Kuring-Gai,Mount Kuring-Gai,-33.6582,151.1436,2080 Mount Kuring-Gai
+2081,"Berowra, Cowan","Berowra, Cowan",-33.6198,151.1505,"2081 Berowra, Cowan"
+2082,"Berowra Creek, Berowra Heights +1","Berowra Creek, Berowra Heights, Berowra Waters",-33.5619,151.169,"2082 Berowra Creek, Berowra Heights +1"
+2083,"Bar Point, Brooklyn +5","Bar Point, Brooklyn, Cheero Point, Cogra Bay, Dangar Island, Milsons Passage, Mooney Mooney",-33.5253,151.1945,"2083 Bar Point, Brooklyn +5"
+2084,"Akuna Bay, Cottage Point +2","Akuna Bay, Cottage Point, Duffys Forest, Terrey Hills",-33.651,151.2169,"2084 Akuna Bay, Cottage Point +2"
+2085,Belrose +2,"Belrose, Belrose West, Davidson",-33.7288,151.2117,2085 Belrose +2
+2086,Frenchs Forest +1,"Frenchs Forest, Frenchs Forest East",-33.7518,151.2292,2086 Frenchs Forest +1
+2087,"Forestville, Killarney Heights","Forestville, Killarney Heights",-33.7661,151.2105,"2087 Forestville, Killarney Heights"
+2088,"Mosman, Spit Junction","Mosman, Spit Junction",-33.8307,151.2434,"2088 Mosman, Spit Junction"
+2089,Neutral Bay +2,"Kurraba Point, Neutral Bay, Neutral Bay Junction",-33.838,151.2169,2089 Neutral Bay +2
+2090,Cremorne +2,"Cremorne, Cremorne Junction, Cremorne Point",-33.8289,151.2231,2090 Cremorne +2
+2092,Seaforth,Seaforth,-33.7966,151.2418,2092 Seaforth
+2093,Balgowlah +4,"Balgowlah, Balgowlah Heights, Clontarf, Manly Vale, North Balgowlah",-33.7932,151.2581,2093 Balgowlah +4
+2094,Fairlight,Fairlight,-33.7952,151.2732,2094 Fairlight
+2095,Manly +1,"Manly, Manly East",-33.8155,151.2947,2095 Manly +1
+2096,"Curl Curl, Freshwater +2","Curl Curl, Freshwater, Harbord, Queenscliff",-33.7768,151.2849,"2096 Curl Curl, Freshwater +2"
+2097,Collaroy +5,"Collaroy, Collaroy Beach, Collaroy Plateau, Collaroy Plateau West, Long Reef, Wheeler Heights",-33.7396,151.2979,2097 Collaroy +5
+2099,Cromer +6,"Cromer, Cromer Heights, Dee Why, Dee Why Beach, Narraweena, North Curl Curl, Wingala",-33.7489,151.28,2099 Cromer +6
+2100,Allambie +5,"Allambie, Allambie Heights, Beacon Hill, Brookvale, North Manly, Oxford Falls",-33.7664,151.2578,2100 Allambie +5
+2101,Narrabeen +4,"Elanora Heights, Ingleside, Narrabeen, Narrabeen Peninsula, North Narrabeen",-33.7071,151.2711,2101 Narrabeen +4
+2102,Warriewood,Warriewood,-33.6899,151.291,2102 Warriewood
+2103,Mona Vale,Mona Vale,-33.6793,151.3028,2103 Mona Vale
+2104,Bayview,Bayview,-33.6649,151.2909,2104 Bayview
+2105,"Church Point, Elvina Bay +4","Church Point, Elvina Bay, Lovett Bay, Mccarrs Creek, Morning Bay, Scotland Island",-33.6422,151.2783,"2105 Church Point, Elvina Bay +4"
+2106,Newport +1,"Newport, Newport Beach",-33.6607,151.3146,2106 Newport +1
+2107,Bilgola +9,"Avalon, Avalon Beach, Bilgola, Bilgola Beach, Bilgola Plateau, Careel Bay, Clareville, Paradise Beach, Taylors Point, Whale Beach",-33.6348,151.3233,2107 Bilgola +9
+2108,"Coasters Retreat, Currawong Beach +4","Coasters Retreat, Currawong Beach, Great Mackerel Beach, Morning Bay, Palm Beach, The Basin",-33.6038,151.3228,"2108 Coasters Retreat, Currawong Beach +4"
+2110,Hunters Hill +2,"Hunters Hill, Hunters Hill West, Woolwich",-33.8361,151.1491,2110 Hunters Hill +2
+2111,"Boronia Park, Gladesville +5","Boronia Park, Gladesville, Henley, Huntleys Cove, Huntleys Point, Monash Park, Tennyson Point",-33.83,151.1245,"2111 Boronia Park, Gladesville +5"
+2112,"Denistone East, Putney +1","Denistone East, Putney, Ryde",-33.8166,151.1084,"2112 Denistone East, Putney +1"
+2113,"Blenheim Road, East Ryde +2","Blenheim Road, East Ryde, Macquarie Park, North Ryde",-33.7942,151.1302,"2113 Blenheim Road, East Ryde +2"
+2114,Denistone +4,"Denistone, Denistone West, Meadowbank, Melrose Park, West Ryde",-33.811,151.0842,2114 Denistone +4
+2115,Ermington,Ermington,-33.8131,151.0598,2115 Ermington
+2116,Rydalmere,Rydalmere,-33.8144,151.0369,2116 Rydalmere
+2117,Dundas +3,"Dundas, Dundas Valley, Oatlands, Telopea",-33.7971,151.0422,2117 Dundas +3
+2118,Carlingford +3,"Carlingford, Carlingford Court, Carlingford North, Kingsdene",-33.7756,151.0435,2118 Carlingford +3
+2119,"Beecroft, Cheltenham","Beecroft, Cheltenham",-33.7555,151.0642,"2119 Beecroft, Cheltenham"
+2120,"Pennant Hills, Thornleigh +1","Pennant Hills, Thornleigh, Westleigh",-33.7311,151.0736,"2120 Pennant Hills, Thornleigh +1"
+2121,"Epping, North Epping","Epping, North Epping",-33.7741,151.0799,"2121 Epping, North Epping"
+2122,"Eastwood, Marsfield","Eastwood, Marsfield",-33.7914,151.0921,"2122 Eastwood, Marsfield"
+2125,West Pennant Hills,West Pennant Hills,-33.7526,151.0318,2125 West Pennant Hills
+2126,Cherrybrook,Cherrybrook,-33.7249,151.0439,2126 Cherrybrook
+2127,"Homebush Bay, Newington +2","Homebush Bay, Newington, Sydney Olympic Park, Wentworth Point",-33.8462,151.0762,"2127 Homebush Bay, Newington +2"
+2128,Silverwater,Silverwater,-33.8359,151.0476,2128 Silverwater
+2130,Summer Hill,Summer Hill,-33.8928,151.1359,2130 Summer Hill
+2131,Ashfield,Ashfield,-33.8876,151.124,2131 Ashfield
+2132,Croydon,Croydon,-33.8824,151.1134,2132 Croydon
+2133,"Croydon Park, Enfield South","Croydon Park, Enfield South",-33.8988,151.1021,"2133 Croydon Park, Enfield South"
+2134,Burwood +1,"Burwood, Burwood North",-33.88,151.1018,2134 Burwood +1
+2135,Strathfield,Strathfield,-33.881,151.0848,2135 Strathfield
+2136,"Burwood Heights, Enfield +1","Burwood Heights, Enfield, Strathfield South",-33.8929,151.0877,"2136 Burwood Heights, Enfield +1"
+2137,"Breakfast Point, Cabarita +3","Breakfast Point, Cabarita, Concord, Mortlake, North Strathfield",-33.8575,151.1038,"2137 Breakfast Point, Cabarita +3"
+2138,Concord West +2,"Concord West, Liberty Grove, Rhodes",-33.8461,151.086,2138 Concord West +2
+2140,Homebush +2,"Homebush, Homebush South, Homebush West",-33.835,151.0709,2140 Homebush +2
+2141,Lidcombe +3,"Berala, Lidcombe, Lidcombe North, Rookwood",-33.8725,151.0448,2141 Lidcombe +3
+2142,"Blaxcell, Camellia +5","Blaxcell, Camellia, Clyde, Granville, Holroyd, Rosehill, South Granville",-33.8327,151.0152,"2142 Blaxcell, Camellia +5"
+2143,Regents Park +2,"Birrong, Potts Hill, Regents Park",-33.8854,151.0219,2143 Regents Park +2
+2144,Auburn +1,"Auburn, Auburn South",-33.8519,151.0268,2144 Auburn +1
+2145,"Constitution Hill, Girraween +7","Constitution Hill, Girraween, Greystanes, Mays Hill, Pemulwuy, Pendle Hill, South Wentworthville, Wentworthville, Westmead",-33.8131,150.9574,"2145 Constitution Hill, Girraween +7"
+2146,Toongabbie +2,"Old Toongabbie, Toongabbie, Toongabbie East",-33.7894,150.9595,2146 Toongabbie +2
+2147,Seven Hills +3,"Kings Langley, Lalor Park, Seven Hills, Seven Hills West",-33.7661,150.9358,2147 Seven Hills +3
+2148,Blacktown +5,"Arndell Park, Blacktown, Huntingwood, Kings Park, Marayong, Prospect",-33.7838,150.9005,2148 Blacktown +5
+2150,Parramatta +2,"Harris Park, Parramatta, Parramatta Westfield",-33.8145,151.0065,2150 Parramatta +2
+2151,"North Parramatta, North Rocks","North Parramatta, North Rocks",-33.7871,151.0125,"2151 North Parramatta, North Rocks"
+2152,Northmead,Northmead,-33.7825,150.9964,2152 Northmead
+2153,"Baulkham Hills, Bella Vista +3","Baulkham Hills, Bella Vista, Crestwood, Norwest, Winston Hills",-33.7317,150.9559,"2153 Baulkham Hills, Bella Vista +3"
+2154,Castle Hill,Castle Hill,-33.7324,151.0009,2154 Castle Hill
+2155,Kellyville +4,"Beaumont Hills, Kellyville, Kellyville Ridge, North Kellyville, Rouse Hill",-33.7315,150.9311,2155 Kellyville +4
+2156,"Annangrove, Glenhaven +1","Annangrove, Glenhaven, Kenthurst",-33.657,150.9745,"2156 Annangrove, Glenhaven +1"
+2157,"Canoelands, Forest Glen +2","Canoelands, Forest Glen, Glenorie, Hillside",-33.6022,150.9911,"2157 Canoelands, Forest Glen +2"
+2158,Dural +2,"Dural, Middle Dural, Round Corner",-33.6903,151.0404,2158 Dural +2
+2159,"Arcadia, Berrilee +2","Arcadia, Berrilee, Fiddletown, Galston",-33.5391,151.0841,"2159 Arcadia, Berrilee +2"
+2160,Merrylands +1,"Merrylands, Merrylands West",-33.8359,150.9766,2160 Merrylands +1
+2161,Guildford +3,"Guildford, Guildford West, Old Guildford, Yennora",-33.8583,150.9837,2161 Guildford +3
+2162,"Chester Hill, Sefton","Chester Hill, Sefton",-33.8835,151.0041,"2162 Chester Hill, Sefton"
+2163,"Carramar, Lansdowne +1","Carramar, Lansdowne, Villawood",-33.8872,150.9795,"2163 Carramar, Lansdowne +1"
+2164,Smithfield +3,"Smithfield, Smithfield West, Wetherill Park, Woodpark",-33.8442,150.875,2164 Smithfield +3
+2165,Fairfield +3,"Fairfield, Fairfield East, Fairfield Heights, Fairfield West",-33.8724,150.9475,2165 Fairfield +3
+2166,Cabramatta +4,"Cabramatta, Cabramatta West, Canley Heights, Canley Vale, Lansvale",-33.8927,150.9294,2166 Cabramatta +4
+2167,Glenfield,Glenfield,-33.9722,150.8904,2167 Glenfield
+2168,"Ashcroft, Busby +6","Ashcroft, Busby, Cartwright, Green Valley, Heckenberg, Hinchinbrook, Miller, Sadleir",-33.9159,150.8753,"2168 Ashcroft, Busby +6"
+2170,Liverpool +10,"Casula, Chipping Norton, Hammondville, Liverpool, Liverpool South, Liverpool Westfield, Lurnea, Moorebank, Mount Pritchard, Prestons, Warwick Farm",-33.9284,150.9214,2170 Liverpool +10
+2171,"Carnes Hill, Cecil Hills +6","Carnes Hill, Cecil Hills, Elizabeth Hills, Horningsea Park, Hoxton Park, Len Waters Estate, Middleton Grange, West Hoxton",-33.9487,150.9119,"2171 Carnes Hill, Cecil Hills +6"
+2172,"Pleasure Point, Sandy Point +1","Pleasure Point, Sandy Point, Voyager Point",-33.9511,150.9174,"2172 Pleasure Point, Sandy Point +1"
+2173,"Holsworthy, Wattle Grove","Holsworthy, Wattle Grove",-34.0742,150.9196,"2173 Holsworthy, Wattle Grove"
+2175,Horsley Park,Horsley Park,-33.845,150.8482,2175 Horsley Park
+2176,"Abbotsbury, Bossley Park +5","Abbotsbury, Bossley Park, Edensor Park, Greenfield Park, Prairiewood, St Johns Park, Wakeley",-33.872,150.8853,"2176 Abbotsbury, Bossley Park +5"
+2177,Bonnyrigg +2,"Bonnyrigg, Bonnyrigg Heights, Wentworth Port",-33.8951,150.8794,2177 Bonnyrigg +2
+2178,"Cecil Park, Kemps Creek +1","Cecil Park, Kemps Creek, Mount Vernon",-33.8748,150.8382,"2178 Cecil Park, Kemps Creek +1"
+2179,"Austral, Leppington","Austral, Leppington",-33.9331,150.812,"2179 Austral, Leppington"
+2190,"Chullora, Greenacre +1","Chullora, Greenacre, Mount Lewis",-33.9019,151.0539,"2190 Chullora, Greenacre +1"
+2191,Belfield,Belfield,-33.9068,151.0855,2191 Belfield
+2192,Belmore,Belmore,-33.921,151.0897,2192 Belmore
+2193,"Ashbury, Canterbury +1","Ashbury, Canterbury, Hurlstone Park",-33.9103,151.1209,"2193 Ashbury, Canterbury +1"
+2194,Campsie,Campsie,-33.9176,151.1018,2194 Campsie
+2195,Lakemba +1,"Lakemba, Wiley Park",-33.9245,151.0769,2195 Lakemba +1
+2196,"Punchbowl, Roselands","Punchbowl, Roselands",-33.9301,151.0578,"2196 Punchbowl, Roselands"
+2197,Bass Hill,Bass Hill,-33.9012,150.9982,2197 Bass Hill
+2198,Georges Hall,Georges Hall,-33.9088,150.9863,2198 Georges Hall
+2199,Yagoona +1,"Yagoona, Yagoona West",-33.9056,151.0232,2199 Yagoona +1
+2200,Bankstown +6,"Bankstown, Bankstown Aerodrome, Bankstown Airport, Bankstown North, Condell Park, Manahan, Mount Lewis",-33.9266,151.0149,2200 Bankstown +6
+2203,Dulwich Hill,Dulwich Hill,-33.9044,151.139,2203 Dulwich Hill
+2204,Marrickville +2,"Marrickville, Marrickville Metro, Marrickville South",-33.9123,151.1555,2204 Marrickville +2
+2205,"Arncliffe, Turrella +1","Arncliffe, Turrella, Wolli Creek",-33.9376,151.148,"2205 Arncliffe, Turrella +1"
+2206,"Clemton Park, Earlwood +1","Clemton Park, Earlwood, Undercliffe",-33.9261,151.1229,"2206 Clemton Park, Earlwood +1"
+2207,Bexley +4,"Bardwell Park, Bardwell Valley, Bexley, Bexley North, Bexley South",-33.9487,151.1195,2207 Bexley +4
+2208,Kingsgrove +1,"Kingsgrove, Kingsway West",-33.9426,151.098,2208 Kingsgrove +1
+2209,"Beverly Hills, Narwee","Beverly Hills, Narwee",-33.9491,151.0753,"2209 Beverly Hills, Narwee"
+2210,Peakhurst +3,"Lugarno, Peakhurst, Peakhurst Heights, Riverwood",-33.9577,151.0523,2210 Peakhurst +3
+2211,Padstow +1,"Padstow, Padstow Heights",-33.9614,151.0322,2211 Padstow +1
+2212,Revesby +2,"Revesby, Revesby Heights, Revesby North",-33.9473,151.0145,2212 Revesby +2
+2213,"East Hills, Panania +1","East Hills, Panania, Picnic Point",-33.9641,150.9978,"2213 East Hills, Panania +1"
+2214,Milperra,Milperra,-33.9414,150.9816,2214 Milperra
+2216,Rockdale +4,"Banksia, Brighton Le Sands, Brighton-Le-Sands, Kyeemagh, Rockdale",-33.9554,151.1482,2216 Rockdale +4
+2217,Kogarah +5,"Beverley Park, Kogarah, Kogarah Bay, Monterey, Ramsgate, Ramsgate Beach",-33.9744,151.1403,2217 Kogarah +5
+2218,"Allawah, Carlton","Allawah, Carlton",-33.9732,151.1175,"2218 Allawah, Carlton"
+2219,"Dolls Point, Sandringham +1","Dolls Point, Sandringham, Sans Souci",-33.9966,151.1325,"2219 Dolls Point, Sandringham +1"
+2220,Hurstville +2,"Hurstville, Hurstville Grove, Hurstville Westfield",-33.9667,151.1018,2220 Hurstville +2
+2221,"Blakehurst, Carss Park +3","Blakehurst, Carss Park, Connells Point, Kyle Bay, South Hurstville",-33.9922,151.106,"2221 Blakehurst, Carss Park +3"
+2222,Penshurst,Penshurst,-33.9647,151.0848,2222 Penshurst
+2223,"Mortdale, Oatley","Mortdale, Oatley",-33.9803,151.0718,"2223 Mortdale, Oatley"
+2224,Sylvania +3,"Kangaroo Point, Sylvania, Sylvania Southgate, Sylvania Waters",-34.0136,151.1019,2224 Sylvania +3
+2225,"Caravan Head, Oyster Bay","Caravan Head, Oyster Bay",-33.9974,151.0879,"2225 Caravan Head, Oyster Bay"
+2226,"Bonnet Bay, Como +1","Bonnet Bay, Como, Jannali",-34.0093,151.0638,"2226 Bonnet Bay, Como +1"
+2227,Gymea +1,"Gymea, Gymea Bay",-34.0498,151.085,2227 Gymea +1
+2228,"Miranda, Yowie Bay","Miranda, Yowie Bay",-34.0377,151.1016,"2228 Miranda, Yowie Bay"
+2229,Caringbah +6,"Caringbah, Caringbah South, Dolans Bay, Lilli Pilli, Port Hacking, Taren Point, Warumbul",-34.0549,151.1201,2229 Caringbah +6
+2230,"Bundeena, Burraneer +4","Bundeena, Burraneer, Cronulla, Greenhills Beach, Maianbar, Woolooware",-34.0932,151.1366,"2230 Bundeena, Burraneer +4"
+2231,Kurnell,Kurnell,-34.0299,151.1935,2231 Kurnell
+2232,Kirrawee +16,"Audley, Bonnie Vale, Garie, Goarra, Grays Point, Jibbon, Kareela, Kirrawee, Loftus, Marley, Palona, Sutherland, Uloola, Warumbul, Wattamolla, Woronora, Yenabilli",-34.079,151.0643,2232 Kirrawee +16
+2233,"Engadine, Heathcote +3","Engadine, Heathcote, Waterfall, Woronora Heights, Yarrawarrah",-34.1146,151.0279,"2233 Engadine, Heathcote +3"
+2234,Menai +6,"Alfords Point, Bangor, Barden Ridge, Illawong, Lucas Heights, Menai, Menai Central",-34.0219,151.0044,2234 Menai +6
+2555,Badgerys Creek,Badgerys Creek,-33.8834,150.7414,2555 Badgerys Creek
+2556,"Bradfield, Bringelly","Bradfield, Bringelly",-33.931,150.7296,"2556 Bradfield, Bringelly"
+2557,"Catherine Field, Gledswood Hills +2","Catherine Field, Gledswood Hills, Gregory Hills, Rossmore",-33.9935,150.7749,"2557 Catherine Field, Gledswood Hills +2"
+2558,"Eagle Vale, Eschol Park +1","Eagle Vale, Eschol Park, Kearns",-34.0316,150.7995,"2558 Eagle Vale, Eschol Park +1"
+2559,"Blairmount, Claymore","Blairmount, Claymore",-34.0513,150.7936,"2559 Blairmount, Claymore"
+2560,Campbelltown +17,"Airds, Ambarvale, Appin, Blair Athol, Bradbury, Campbelltown, Campbelltown North, Cataract, Englorie Park, Gilead, Glen Alpine, Kentlyn, Leumeah, Rosemeadow, Ruse, St Helens Park, Wedderburn, Woodbine",-34.1942,150.7684,2560 Campbelltown +17
+2563,Menangle Park,Menangle Park,-34.1027,150.7498,2563 Menangle Park
+2564,"Glenquarie, Long Point +1","Glenquarie, Long Point, Macquarie Fields",-33.9984,150.8949,"2564 Glenquarie, Long Point +1"
+2565,"Bardia, Denham Court +2","Bardia, Denham Court, Ingleburn, Macquarie Links",-33.9961,150.8438,"2565 Bardia, Denham Court +2"
+2566,Minto +5,"Bow Bowing, Minto, Minto Heights, Raby, St Andrews, Varroville",-34.0273,150.8423,2566 Minto +5
+2567,Narellan +5,"Currans Hill, Harrington Park, Mount Annan, Narellan, Narellan Vale, Smeaton Grange",-34.0552,150.7565,2567 Narellan +5
+2568,Menangle,Menangle,-34.1474,150.718,2568 Menangle
+2569,Douglas Park,Douglas Park,-34.196,150.7089,2569 Douglas Park
+2570,Camden +23,"Belimbla Park, Bickley Vale, Brownlow Hill, Burragorang Valley, Camden, Camden Park, Camden South, Cawdor, Cobbitty, Elderslie, Ellis Lane, Glenmore, Grasmere, Kirkham, Lefevres Corner, Mount Hunter, Nattai, Oakdale, Oran Park, Orangeville, Spring Farm, The Oaks, Theresa Park, Werombi",-34.0429,150.5253,2570 Camden +23
+2571,Balmoral +8,"Balmoral, Balmoral Village, Buxton, Couridjah, Maldon, Mowbray Park, Picton, Razorback, Wilton",-34.1672,150.6225,2571 Balmoral +8
+2572,"Lakesland, Thirlmere","Lakesland, Thirlmere",-34.1931,150.5592,"2572 Lakesland, Thirlmere"
+2573,Tahmoor,Tahmoor,-34.2184,150.5846,2573 Tahmoor
+2574,"Avon, Bargo +2","Avon, Bargo, Pheasants Nest, Yanderra",-34.2956,150.5752,"2574 Avon, Bargo +2"
+2745,"Glenmore Park, Greendale +4","Glenmore Park, Greendale, Luddenham, Mulgoa, Regentville, Wallacia",-33.8713,150.6715,"2745 Glenmore Park, Greendale +4"
+2747,Werrington +11,"Caddens, Cambridge Gardens, Cambridge Park, Claremont Meadows, Jordan Springs, Kingswood, Llandilo, Shane Park, Shanes Park, Werrington, Werrington County, Werrington Downs",-33.7223,150.7394,2747 Werrington +11
+2748,Orchard Hills,Orchard Hills,-33.811,150.7232,2748 Orchard Hills
+2749,"Castlereagh, Cranebrook","Castlereagh, Cranebrook",-33.7022,150.6868,"2749 Castlereagh, Cranebrook"
+2750,Penrith +6,"Emu Heights, Emu Plains, Jamisontown, Leonay, Penrith, Penrith South, South Penrith",-33.7555,150.6786,2750 Penrith +6
+2752,"Brereton, Silverdale +1","Brereton, Silverdale, Warragamba",-33.9365,150.586,"2752 Brereton, Silverdale +1"
+2753,Richmond +8,"Agnes Banks, Bowen Mountain, Grose Vale, Grose Wold, Hobartville, Londonderry, Richmond, Richmond Lowlands, Yarramundi",-33.604,150.6461,2753 Richmond +8
+2754,"North Richmond, Tennyson +1","North Richmond, Tennyson, The Slopes",-33.5579,150.728,"2754 North Richmond, Tennyson +1"
+2756,Colo +28,"Bligh Park, Cattai, Central Colo, Clarendon, Colo, Colo Heights, Cornwallis, Cumberland Reach, Ebenezer, Freemans Reach, Glossodia, Leets Vale, Lower Portland, Maroota, Mcgraths Hill, Mellong, Mulgrave, Pitt Town, Pitt Town Bottoms, Sackville, Sackville North, Scheyville, South Maroota, South Windsor, Upper Colo, Wilberforce, Windsor, Windsor Downs, Womerah",-33.4663,150.8874,2756 Colo +28
+2757,Kurmond,Kurmond,-33.5548,150.6921,2757 Kurmond
+2758,Kurrajong +10,"Berambing, Bilpin, Blaxlands Ridge, East Kurrajong, Kurrajong, Kurrajong Heights, Kurrajong Hills, Mount Tomah, Mountain Lagoon, The Devils Wilderness, Wheeny Creek",-33.4836,150.6018,2758 Kurrajong +10
+2759,"Erskine Park, St Clair","Erskine Park, St Clair",-33.8225,150.7818,"2759 Erskine Park, St Clair"
+2760,St Marys +6,"Colyton, North St Marys, Oxley Park, Ropes Crossing, St Marys, St Marys East, St Marys South",-33.764,150.7801,2760 St Marys +6
+2761,Glendenning +5,"Colebee, Dean Park, Glendenning, Hassall Grove, Oakhurst, Plumpton",-33.742,150.8475,2761 Glendenning +5
+2762,"Schofields, Tallawong","Schofields, Tallawong",-33.6989,150.8843,"2762 Schofields, Tallawong"
+2763,"Acacia Gardens, Nirimba Fields +1","Acacia Gardens, Nirimba Fields, Quakers Hill",-33.7256,150.8955,"2763 Acacia Gardens, Nirimba Fields +1"
+2765,"Angus, Berkshire Park +11","Angus, Berkshire Park, Box Hill, Gables, Grantham Farm, Maraylya, Marsden Park, Melonba, Nelson, Oakville, Richards, Riverstone, Vineyard",-33.663,150.8603,"2765 Angus, Berkshire Park +11"
+2766,"Eastern Creek, Rooty Hill","Eastern Creek, Rooty Hill",-33.8104,150.8508,"2766 Eastern Creek, Rooty Hill"
+2767,"Bungarribee, Doonside +1","Bungarribee, Doonside, Woodcroft",-33.7638,150.8711,"2767 Bungarribee, Doonside +1"
+2768,"Glenwood, Parklea +1","Glenwood, Parklea, Stanhope Gardens",-33.7379,150.9227,"2768 Glenwood, Parklea +1"
+2769,The Ponds,The Ponds,-33.7055,150.9055,2769 The Ponds
+2770,Mount Druitt +12,"Bidwill, Blackett, Dharruk, Emerton, Hebersham, Lethbridge Park, Minchinbury, Mount Druitt, Mount Druitt Village, Shalvey, Tregear, Whalan, Willmot",-33.7564,150.8102,2770 Mount Druitt +12
+2773,"Glenbrook, Lapstone","Glenbrook, Lapstone",-33.7688,150.6268,"2773 Glenbrook, Lapstone"
+2774,Blaxland +3,"Blaxland, Blaxland East, Mount Riverview, Warrimoo",-33.7327,150.629,2774 Blaxland +3
+2775,"Central Macdonald, Fernances +16","Central Macdonald, Fernances, Gunderman, Higher Macdonald, Laughtondale, Leets Vale, Lower Hawkesbury, Lower Macdonald, Marlow, Mogo Creek, Perrys Crossing, Singletons Mill, Spencer, St Albans, Upper Macdonald, Webbs Creek, Wisemans Ferry, Wrights Creek",-33.3055,150.9186,"2775 Central Macdonald, Fernances +16"
+2776,Faulconbridge,Faulconbridge,-33.6669,150.5531,2776 Faulconbridge
+2777,"Hawkesbury Heights, Springwood +4","Hawkesbury Heights, Springwood, Sun Valley, Valley Heights, Winmalee, Yellow Rock",-33.6925,150.588,"2777 Hawkesbury Heights, Springwood +4"
+2778,"Linden, Woodford","Linden, Woodford",-33.7285,150.4845,"2778 Linden, Woodford"
+2779,Hazelbrook,Hazelbrook,-33.7237,150.4593,2779 Hazelbrook
+2780,Katoomba +3,"Katoomba, Leura, Medlow Bath, Yosemite",-33.8329,150.4356,2780 Katoomba +3
+2782,"Kedumba, Wentworth Falls","Kedumba, Wentworth Falls",-33.7071,150.3712,"2782 Kedumba, Wentworth Falls"
+2783,Lawson,Lawson,-33.7256,150.4318,2783 Lawson
+2784,Bullaburra,Bullaburra,-33.7299,150.407,2784 Bullaburra
+2785,Megalong +3,"Blackheath, Megalong, Megalong Valley, Shipley",-33.7077,150.1815,2785 Megalong +3
+2786,"Bell, Dargan +3","Bell, Dargan, Mount Irvine, Mount Victoria, Mount Wilson",-33.5331,150.3178,"2786 Bell, Dargan +3"

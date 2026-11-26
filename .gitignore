@@ -1,0 +1,10 @@
+data/raw/*.xlsx
+data/processed/
+data/rentals.db
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.~*.twbr
+*_before_fixes.twb
+README_stage1_original.md

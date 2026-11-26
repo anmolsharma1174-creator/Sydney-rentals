@@ -1605,7 +1605,7 @@
           </zone>
           <zone forceUpdate='true' h='10111' id='19' type-v2='text' w='98666' x='667' y='89000'>
             <formatted-text>
-              <run fontcolor='#00000099' fontname='Tableau Light' fontsize='10'><![CDATA[Source: NSW Fair Trading rental bond lodgements, 2023–2025 (626,602 new leases). Built by Anmol Sharma. Code: github.com/anomolsharma1174-creator/sydney-rentals]]></run>
+              <run fontcolor='#00000099' fontname='Tableau Light' fontsize='10'><![CDATA[Source: NSW Fair Trading rental bond lodgements, 2023–2025 (626,602 new leases). Built by Anmol Sharma. Code: github.com/anmolsharma1174-creator/Sydney-rentals]]></run>
             </formatted-text>
             <zone-style>
               <format attr='border-color' value='#000000' />
@@ -1720,7 +1720,7 @@
                 </zone>
                 <zone forceUpdate='true' h='10111' id='19' type-v2='text' w='98666' x='667' y='89000'>
                   <formatted-text>
-                    <run fontcolor='#00000099' fontname='Tableau Light' fontsize='10'><![CDATA[Source: NSW Fair Trading rental bond lodgements, 2023–2025 (626,602 new leases). Built by Anmol Sharma. Code: github.com/anomolsharma1174-creator/sydney-rentals]]></run>
+                    <run fontcolor='#00000099' fontname='Tableau Light' fontsize='10'><![CDATA[Source: NSW Fair Trading rental bond lodgements, 2023–2025 (626,602 new leases). Built by Anmol Sharma. Code: github.com/anmolsharma1174-creator/Sydney-rentals]]></run>
                   </formatted-text>
                   <zone-style>
                     <format attr='border-color' value='#000000' />
